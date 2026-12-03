@@ -1,25 +1,20 @@
 {
-    "name": "MadLab/PHPCornerstone-Core",
-    "type": "framework",
-    "description": "PHP Cornerstone: an MVC framework focused on code organization, intelligent routing, and facilitating DRY principles.",
-    "keywords": ["framework, mvc"],
-    "homepage": "http://www.phpcornerstone.com",
-    "authors": [
-        {
-            "name": "Nick Ashley",
-            "email": "nick@madlab.com"
-        },
-        {
-            "name": "Robert Gentel",
-            "email": "robert@madlab.com"
-        }
-    ],
-    "require": {
-        "php": ">=5.3"
+  "name": "madlab/phpcornerstone-core",
+  "description": "Clean URLs for ordinary PHP websites.",
+  "type": "library",
+  "require": {
+    "php": ">=8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cornerstone\\": "src/"
     },
-    "autoload": {
-        "psr-0": {
-            "MadLab\\Cornerstone": "src\/"
-        }
-    }
+    "files": [
+      "src/functions.php"
+    ]
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "license": "MIT"
 }
