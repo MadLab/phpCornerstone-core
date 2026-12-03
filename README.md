@@ -2,8 +2,7 @@
 
 Clean URLs for ordinary PHP websites. PHP 8.3+, no runtime dependencies.
 
-This is the **1.0 rewrite under review**, not a published release. It replaces the
-old MVC application API. The companion `madlab/phpcornerstone` project is the
+Version 1.0 replaces the old MVC application API with file-based page routing. The companion `madlab/phpcornerstone` project is the
 website and downloadable starter.
 
 ```php
